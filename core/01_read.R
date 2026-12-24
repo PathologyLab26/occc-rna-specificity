@@ -1,0 +1,12 @@
+options(warn=2)
+f <- commandArgs(trailingOnly=TRUE)
+d <- readRDS(f[1])
+if(is.list(d) && is.null(dim(d))) d <- d[[1]]
+if(nrow(d)<ncol(d)) d <- t(d)
+d <- as.matrix(d)
+stopifnot(is.numeric(d),nrow(d)==57616,ncol(d)==200,!anyDuplicated(rownames(d)),!anyDuplicated(colnames(d)),all(is.finite(d)))
+ids <- readLines(file("stdin"))
+stopifnot(length(ids)==141,all(ids %in% rownames(d)))
+message("R ",as.character(getRversion())," ",nrow(d)," by ",ncol(d),"; selected rows ",length(ids))
+cat(paste(colnames(d),collapse="\t"),"\n",sep="")
+for(i in ids)cat(paste(c(i,sprintf("%.17g",d[i,])),collapse="\t"),"\n",sep="")

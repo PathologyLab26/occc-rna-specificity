@@ -1,0 +1,7 @@
+The file classification.py.txt is the unmodified module from the Greene Laboratory mpmp project.
+Upstream module https://github.com/greenelab/mpmp/blob/d2b2860b4c84dd12916759549ee49c542956b790/mpmp/prediction/classification.py
+Commit d2b2860b4c84dd12916759549ee49c542956b790
+SHA-256 0b63b3b875ec53c157ae17fc550878f2c154d0f494cdc4350ce4a6acf5348738
+The accompanying LICENSE.txt is the upstream BSD 3-Clause license.
+
+The independent adaptation in sensitivity/06_crawford.py checks the digest and extracts train_linear_classifier only. It replaces the obsolete scikit-learn loss name 'log' with 'log_loss' and sets n_jobs to 1. The rank inputs, target labels, three development source folds, evaluation and paired comparisons are specific to this analysis. This is an adaptation of the classifier for a common input set. It does not reproduce Crawford et al.'s original cohorts or their entire pipeline. No endorsement is implied.

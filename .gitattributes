@@ -1,0 +1,3 @@
+# Exact bytes are used by the input and code integrity checks.
+* -text
+*.zip binary

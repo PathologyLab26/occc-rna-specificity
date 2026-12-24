@@ -1,0 +1,24 @@
+# Tested with 64-bit CPython 3.12.14 on Windows (PyPI win_amd64, CPU).
+# R packages and the optional two-workbook check are described in README.md.
+numpy==2.3.5
+openpyxl==3.1.5
+scipy==1.16.3
+scikit-learn==1.7.2
+joblib==1.5.2
+threadpoolctl==3.6.0
+h5py==3.16.0
+Pillow==13.0.0
+torch==2.9.1
+torchvision==0.24.1
+
+# Additional packages used by the tested Python environment.
+Jinja2==3.1.6
+MarkupSafe==3.0.3
+et_xmlfile==2.0.0
+filelock==3.20.3
+fsspec==2025.12.0
+mpmath==1.3.0
+networkx==3.5
+setuptools==84.2.1
+sympy==1.14.0
+typing_extensions==4.16.0
